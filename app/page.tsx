@@ -1,6 +1,6 @@
 "use client";
 
-import { SignUpButton, useUser } from "@clerk/nextjs";
+import { SignInButton, SignUpButton, useUser } from "@clerk/nextjs";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -20,7 +20,7 @@ import {
 import Navbar from "@/components/navbar";
 
 export default function HomePage() {
-  const { isSignedIn } = useUser();
+  const { isSignedIn, user } = useUser();
 
   const features = [
     {
@@ -46,7 +46,7 @@ export default function HomePage() {
   ];
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-blue-50 via-white to-purple-50">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50">
       <Navbar />
 
       {/* Hero Section */}

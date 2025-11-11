@@ -108,14 +108,14 @@ export default function DashboardPage() {
   //   );
   // }
 
-  // if (error) {
-  //   return (
-  //     <div>
-  //       <h2> Error loading boards</h2>
-  //       <p>{error}</p>
-  //     </div>
-  //   );
-  // }
+  if (error) {
+    return (
+      <div>
+        <h2> Error loading boards</h2>
+        <p>{error}</p>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -128,7 +128,7 @@ export default function DashboardPage() {
             {user?.firstName ?? user?.emailAddresses[0].emailAddress}! 👋
           </h1>
           <p className="text-gray-600">
-            Here&apos;s what&apos;s happening with your boards today.
+            Here's what's happening with your boards today.
           </p>
         </div>
 
