@@ -88,6 +88,7 @@ export function useBoard(boardId: string) {
         supabase!,
         boardId
       );
+      console.log("🚀 ~ loadBoard ~ data:", data);
       setBoard(data.board);
       setColumns(data.columnsWithTasks);
     } catch (err) {

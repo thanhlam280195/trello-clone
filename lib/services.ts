@@ -20,6 +20,7 @@ export const boardService = {
       .select("*")
       .eq("user_id", userId)
       .order("created_at", { ascending: false });
+    console.log("🚀 ~ error:", error);
 
     if (error) throw error;
 
